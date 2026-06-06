@@ -1,0 +1,6 @@
+{
+  "name": "Task Tracking Dashboard",
+  "description": "A real-time task and order tracking dashboard for customers of Filtech Plus, featuring secure share links, status updates, progress notifications, and comprehensive filtering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
